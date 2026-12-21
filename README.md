@@ -1,0 +1,1 @@
+# MIT No Sanctions License (`MIT-NS`)
